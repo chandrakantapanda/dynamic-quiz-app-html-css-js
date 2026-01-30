@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Python Quiz — Improved</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="card">
+        <div class="top-row">
+            <div class="title">Python Quiz — Quickfire</div>
+            <div class="meta">@programmerchandra • <span id="total">0</span> Q</div>
+        </div>
+
+        <div class="quiz-area">
+            <div class="progress-wrap">
+                <div class="progress"><i id="progress-bar"></i></div>
+                <div class="counter" id="counter">Question 1 / 1</div>
+            </div>
+
+            <h2 id="question">Loading...</h2>
+
+            <div id="answer"></div>
+
+            <div class="controls">
+                <button id="prev-btn" class="control-btn secondary">Prev</button>
+                <button id="next-btn" class="control-btn">Next</button>
+            </div>
+
+            <div class="end-screen" id="end-screen">
+                <h2 id="end-title">Your score</h2>
+                <p id="end-text"></p>
+                <div class="share">
+                    <button id="copy-btn" class="pill">Copy Score</button>
+                    <button id="try-again" class="pill">Try Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="questions.js"></script>
+    <script src="myjs.js"></script>
+    <script>
+    </script>
+
+</body>
+
+</html>
